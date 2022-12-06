@@ -43,7 +43,7 @@
     "babel-plugin-transform-object-rest-spread": "^6.23.0",
     "babel-preset-env": "^1.5.2",
     "jasmine": "^2.5.3",
-    "nodemon": "^1.11.0"
+    "nodemon": "^2.0.20"
   },
   "files": [
     "index.js",
